@@ -30,6 +30,7 @@ description: Software packages for nonparametric and semiparametric methods.
       </ul>
     </article>
 
+    <!--
     <article class="package-card">
       <div>
         <div class="package-card-header">
@@ -41,6 +42,7 @@ description: Software packages for nonparametric and semiparametric methods.
         <li>Coming soon...</li>
       </ul>
     </article>
+    -->
 
     <article class="package-card">
       <div>
