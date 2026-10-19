@@ -11,7 +11,7 @@ Replication files and illustration code using NP Packages.
 
 ## Research Articles and Applications
 
-- Cattaneo, Crump, Farrell and Feng (2026): [Nonlinear Binscatter Methods](https://github.com/nppackages-replication/CCFF_2025_RESTAT).<br>
+- Cattaneo, Crump, Farrell and Feng (2026): [Nonlinear Binscatter Methods](https://github.com/nppackages-replication/CCFF_2026_RESTAT).<br>
 _Review of Economics and Statistics_, revise and resubmit.
 
 - Cattaneo, Feng, Palomba and Titiunik (2027): [Uncertainty Quantification in Synthetic Controls with Staggered Treatment Adoption](https://github.com/nppackages-replication/CFPT_2027_RESTAT).<br>
@@ -35,7 +35,7 @@ _Bernoulli_ 28(4): 2998-3022.
 - Cattaneo, Jansson and Ma (2022): [lpdensity: Local Polynomial Density Estimation and Inference](https://github.com/nppackages-replication/CJM_2022_JSS).<br>
 _Journal of Statistical Software_ 101(2): 1-25.
 
-- Cattaneo, Farrell and Feng (2020): [Large Sample Properties of Partitioning-Based Series Estimators](https://github.com/nppackages-replication/CFF-2020-AOS).<br>
+- Cattaneo, Farrell and Feng (2020): [Large Sample Properties of Partitioning-Based Series Estimators](https://github.com/nppackages-replication/CFF_2020_AOS).<br>
 _Annals of Statistics_ 48(3): 1718-1741.
 
 - Cattaneo, Jansson and Ma (2020): [Simple Local Polynomial Density Estimators](https://github.com/nppackages-replication/CJM_2020_JASA).<br>
