@@ -9,7 +9,6 @@ The site is a lean entry point for nonparametric and semiparametric software, re
 ## Packages
 
 - [binsreg](https://github.com/nppackages/binsreg): binscatter methods for partition selection, estimation, inference, and graphical procedures.
-- [portsort](https://github.com/nppackages/portsort): estimation and inference using portfolio sorting methods.
 - [lspartition](https://github.com/nppackages/lspartition): partitioning-based least squares methods, including B-splines, wavelets, and piecewise polynomial regression estimators.
 - [nprobust](https://github.com/nppackages/nprobust): kernel density and local polynomial regression methods.
 - [lpdensity](https://github.com/nppackages/lpdensity): local polynomial distribution and density regression methods.
